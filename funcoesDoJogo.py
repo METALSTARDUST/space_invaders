@@ -7,6 +7,7 @@ def checa_eventos(ship):
 
         for even in pygame.event.get():
             if even.type == pygame.QUIT:
+                pygame.quit()
                 sys.exit()
 
 

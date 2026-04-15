@@ -1,3 +1,4 @@
+import os
 import pygame
 
 class Ship():
@@ -6,7 +7,8 @@ class Ship():
         #carregamento da tela do jogo
         self.screen = screen
         #carregamento da imagem da nave
-        self.image = pygame.image.load('ship.bmp')
+        ship_dir = os.path.dirname(os.path.abspath(__file__))
+        self.image = pygame.image.load(os.path.join(ship_dir, 'ship.bmp'))
 
         #coletando o retângulo da imagem da tela
         self.rect = self.image.get_rect()
